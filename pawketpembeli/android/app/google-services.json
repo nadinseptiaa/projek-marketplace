@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "417204390435",
+    "project_id": "pawket-app-9b75e",
+    "storage_bucket": "pawket-app-9b75e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417204390435:android:4d36f408ba91400eb47f96",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUEPPiffcPsFAahwiB7FsDqSFJU4p80kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417204390435:android:094803832245338db47f96",
+        "android_client_info": {
+          "package_name": "com.example.pawketpembeli"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUEPPiffcPsFAahwiB7FsDqSFJU4p80kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
